@@ -8,13 +8,13 @@ import {
   Download,
   ExternalLink,
   GraduationCap,
-  GitBranch,
-  Link,
   Mail,
   MapPin,
   Menu,
   X,
 } from 'lucide-react'
+import { FaGithub, FaLinkedin } from 'react-icons/fa6'
+import { SiLeetcode } from 'react-icons/si'
 import './App.css'
 
 const profile = {
@@ -313,9 +313,9 @@ Achievements
               </button>
             </div>
             <div className="social-row" aria-label="Social links">
-              <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><GitBranch /></a>
-              <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><Link /></a>
-              <a href={profile.leetcode} target="_blank" rel="noreferrer" aria-label="LeetCode"><Code2 /></a>
+              <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub"><FaGithub /></a>
+              <a href={profile.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn"><FaLinkedin /></a>
+              <a href={profile.leetcode} target="_blank" rel="noreferrer" aria-label="LeetCode"><SiLeetcode /></a>
               <a href={`mailto:${profile.email}`} aria-label="Email"><Mail /></a>
             </div>
           </motion.div>
@@ -422,7 +422,7 @@ Achievements
                   </div>
                   <div className="project-actions">
                     <span className="button button-disabled" title="Add the deployed URL">Live Demo <ExternalLink size={15} /></span>
-                    <span className="button button-disabled" title="Add the repository URL">GitHub <GitBranch size={15} /></span>
+                    <span className="button button-disabled" title="Add the repository URL">GitHub <FaGithub size={15} /></span>
                   </div>
                 </div>
               </motion.article>
@@ -502,8 +502,8 @@ Achievements
               </p>
               <div className="contact-details">
                 <a href={`mailto:${profile.email}`}><Mail /> <span><small>Email</small>{profile.email}</span></a>
-                <a href={profile.linkedin} target="_blank" rel="noreferrer"><Link /> <span><small>LinkedIn</small>ankit-gupta</span></a>
-                <a href={profile.github} target="_blank" rel="noreferrer"><GitBranch /> <span><small>GitHub</small>ankit012s</span></a>
+                <a href={profile.linkedin} target="_blank" rel="noreferrer"><FaLinkedin /> <span><small>LinkedIn</small>ankit-gupta</span></a>
+                <a href={profile.github} target="_blank" rel="noreferrer"><FaGithub /> <span><small>GitHub</small>ankit012s</span></a>
                 <span><MapPin /> <span><small>Location</small>Lucknow, Uttar Pradesh</span></span>
               </div>
             </div>
